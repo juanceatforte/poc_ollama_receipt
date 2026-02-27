@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/src/ReceiptScanner/obj
+/src/ReceiptScanner/bin/Debug/net10.0
+/src/ReceiptScanner/.vs/ReceiptScanner.slnx
+/.vs
